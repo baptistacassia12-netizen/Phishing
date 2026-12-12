@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<title>Diagramas — Phishing: o anzol escondido no teu email</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;padding:30px;background:#f6f7f9;font-family:Inter,"Segoe UI",Arial,sans-serif;color:#16202a}
+  .fig{background:#fff;border:1px solid #d9dee3;border-radius:8px;padding:26px 28px;margin:0 auto 30px;width:1100px}
+  .fig h2{margin:0 0 4px;font-size:18px} .fig p.c{margin:0 0 20px;color:#5b6672;font-size:13px}
+  /* fases */
+  .fases{display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative}
+  .fase{padding:0 10px;text-align:center;position:relative}
+  .fase .num{width:46px;height:46px;border-radius:50%;margin:0 auto 10px;display:grid;place-items:center;font-weight:800;color:#fff;font-size:18px;position:relative;z-index:2}
+  .fase:not(:last-child)::after{content:"";position:absolute;top:23px;left:calc(50% + 23px);right:calc(-50% + 23px);height:3px;background:#cfd6dd;z-index:1}
+  .fase h3{margin:0 0 6px;font-size:15px}
+  .fase .t{font-size:12.5px;color:#3b4652;line-height:1.45;min-height:72px}
+  .fase .def{margin-top:10px;font-size:12px;background:#e8f5ee;color:#1f5f3f;border-radius:5px;padding:7px 8px;line-height:1.35;text-align:left}
+  .fase .def b{display:block;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:2px}
+  /* arquitetura */
+  .arq{display:grid;grid-template-columns:170px 40px 1fr 40px 190px;align-items:center}
+  .box{border:2px solid #2a6f97;border-radius:8px;padding:12px 14px;background:#f1f7fb;font-size:13px;line-height:1.4}
+  .box h4{margin:0 0 4px;font-size:14px;color:#174a66}
+  .seta{font-size:26px;color:#8a96a3;text-align:center}
+  .mods{display:grid;grid-template-columns:1fr 1fr;gap:10px;border:2px dashed #aab4be;border-radius:10px;padding:14px;position:relative}
+  .mods::before{content:"detetor_phishing.py — análise em camadas (independentes)";position:absolute;top:-10px;left:14px;background:#fff;padding:0 6px;font-size:11.5px;color:#5b6672;font-weight:600}
+  .mod{border:1.5px solid #c9d2da;border-radius:6px;padding:9px 11px;font-size:12px;background:#fff}
+  .mod b{display:block;font-size:13px;margin-bottom:2px}
+  .mod code{font-size:11px;color:#b42318}
+  .motor{grid-column:1/-1;background:#16202a;color:#fff;border-color:#16202a;text-align:center}
+  .motor b{color:#fff}
+  .out{display:grid;gap:10px}
+  .lvl{display:flex;gap:6px;margin-top:6px}
+  .lvl span{flex:1;text-align:center;font-size:11px;font-weight:700;padding:4px 0;border-radius:3px}
+  /* defesa em profundidade */
+  .camadas{display:grid;gap:8px}
+  .cam{display:grid;grid-template-columns:200px 1fr 170px;gap:16px;align-items:center;border-radius:7px;padding:12px 16px;font-size:13px}
+  .cam b{font-size:14px}
+  .cam .q{font-size:11.5px;text-align:right;font-weight:600}
+</style>
+</head>
+<body>
+
+<!-- FIGURA: FASES -->
+<div class="fig" id="fig-fases">
+  <h2>Anatomia de um ataque de phishing</h2>
+  <p class="c">As cinco fases de um ataque típico e, em cada uma, o controlo que o pode interromper.</p>
+  <div class="fases">
+    <div class="fase"><div class="num" style="background:#5b6672">1</div><h3>Preparação</h3>
+      <div class="t">Escolhe a entidade a imitar, regista um domínio parecido e copia o aspeto do site oficial.</div>
+      <div class="def"><b>Controlo</b>Monitorização de domínios semelhantes; DMARC <i>p=reject</i> no domínio oficial.</div></div>
+    <div class="fase"><div class="num" style="background:#7a5c99">2</div><h3>Envio</h3>
+      <div class="t">Envio em massa (email, SMS) ou dirigido a uma pessoa (<i>spear phishing</i>).</div>
+      <div class="def"><b>Controlo</b>Filtros anti-spam, verificação SPF/DKIM/DMARC no servidor recetor.</div></div>
+    <div class="fase"><div class="num" style="background:#c06014">3</div><h3>Isca</h3>
+      <div class="t">Urgência, medo ou recompensa: "conta bloqueada", "encomenda retida", "ganhou um prémio".</div>
+      <div class="def"><b>Controlo</b>Formação e sensibilização; <b style="display:inline;text-transform:none;letter-spacing:0">detetor heurístico</b> (este projeto).</div></div>
+    <div class="fase"><div class="num" style="background:#b42318">4</div><h3>Captura</h3>
+      <div class="t">A vítima abre o link ou o anexo e introduz credenciais numa página falsa.</div>
+      <div class="def"><b>Controlo</b>Bloqueio de URLs maliciosos no navegador/DNS; gestor de palavras-passe.</div></div>
+    <div class="fase"><div class="num" style="background:#7a1d14">5</div><h3>Exploração</h3>
+      <div class="t">Acesso à conta, pagamentos, venda dos dados ou movimento para outros sistemas.</div>
+      <div class="def"><b>Controlo</b>Autenticação multifator (MFA), alertas de início de sessão, resposta a incidentes.</div></div>
+  </div>
+</div>
+
+<!-- FIGURA: ARQUITETURA -->
+<div class="fig" id="fig-arquitetura">
+  <h2>Arquitetura do detetor</h2>
+  <p class="c">Fluxo de dados desde o ficheiro de entrada até à decisão. Cada módulo produz sinais com um peso; o motor soma-os.</p>
+  <div class="arq">
+    <div class="box"><h4>Entrada</h4>Ficheiro <b>.eml</b> (RFC 5322)<br>ou <b>URL</b> isolado<br><span style="color:#5b6672;font-size:11.5px">só leitura — nada é aberto ou executado</span></div>
+    <div class="seta">→</div>
+    <div class="mods">
+      <div class="mod"><b>① Cabeçalhos e autenticação</b>SPF / DKIM / DMARC, nome vs. domínio, Reply-To<br><code>autenticacao_falhou · nome_vs_dominio · reply_to_diferente</code></div>
+      <div class="mod"><b>② Domínios</b>Semelhança com domínios legítimos (Levenshtein, homóglifos, hífenes, subdomínios)<br><code>dominio_semelhante</code></div>
+      <div class="mod"><b>③ Links / URLs</b>IP, punycode, "@", encurtadores, TLD, HTTPS, texto ≠ destino<br><code>url_* · link_texto_diferente</code></div>
+      <div class="mod"><b>④ Conteúdo e anexos</b>Urgência, pedido de dados, saudação genérica, extensões perigosas<br><code>urgencia · pedido_dados · anexo_perigoso</code></div>
+      <div class="mod motor"><b>⑤ Motor de pontuação</b>Σ pesos dos sinais (cada sinal conta uma vez) · limite 100</div>
+    </div>
+    <div class="seta">→</div>
+    <div class="out">
+      <div class="box"><h4>Decisão</h4>
+        <div class="lvl"><span style="background:#e8f5ee;color:#1f7a4d">BAIXO<br>0–24</span><span style="background:#fff4d6;color:#8a5a00">MÉDIO<br>25–49</span><span style="background:#fdecea;color:#b42318">ALTO<br>≥50</span></div></div>
+      <div class="box"><h4>Evidências</h4>Terminal (explicação)<br>JSON / log <code style="font-size:11px">.jsonl</code><br>Métricas + gráficos</div>
+    </div>
+  </div>
+</div>
+
+<!-- FIGURA: DEFESA EM PROFUNDIDADE -->
+<div class="fig" id="fig-camadas">
+  <h2>Defesa em profundidade contra phishing</h2>
+  <p class="c">Nenhuma camada é suficiente sozinha; o detetor complementa as camadas técnicas e a humana.</p>
+  <div class="camadas">
+    <div class="cam" style="background:#eef3f8"><b>1. Domínio do remetente</b><span>SPF, DKIM e DMARC publicados pela organização legítima impedem a falsificação direta do seu domínio.</span><span class="q" style="color:#174a66">Controlo técnico · preventivo</span></div>
+    <div class="cam" style="background:#e6eef6"><b>2. Gateway de email</b><span>Filtros anti-spam, reputação de IP/domínio, <i>sandbox</i> de anexos e reescrita de URLs.</span><span class="q" style="color:#174a66">Controlo técnico · preventivo</span></div>
+    <div class="cam" style="background:#dbe7f2;outline:2px solid #2a6f97"><b>3. Análise heurística</b><span>Este projeto: sinais explicáveis em cabeçalhos, domínios, links, conteúdo e anexos, com pontuação de risco.</span><span class="q" style="color:#174a66">Controlo técnico · detetivo</span></div>
+    <div class="cam" style="background:#e8f5ee"><b>4. Utilizador</b><span>Formação, verificação do remetente e do link, uso do canal oficial, reporte de mensagens suspeitas.</span><span class="q" style="color:#1f5f3f">Controlo humano · preventivo</span></div>
+    <div class="cam" style="background:#fdecea"><b>5. Contenção</b><span>MFA, gestor de palavras-passe, alertas de início de sessão e plano de resposta a incidentes.</span><span class="q" style="color:#7a1d14">Controlo técnico · corretivo</span></div>
+  </div>
+</div>
+
+</body>
+</html>

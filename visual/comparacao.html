@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<title>Email legítimo vs. phishing — anatomia lado a lado</title>
+<style>
+  :root{--ink:#16202a;--muted:#5b6672;--line:#d9dee3;--ok:#1f7a4d;--ok-bg:#e8f5ee;--bad:#b42318;--bad-bg:#fdecea;--paper:#f6f7f9}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Inter,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper);padding:32px}
+  header{max-width:1240px;margin:0 auto 20px}
+  h1{font-size:26px;margin:0 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--muted);margin:0;font-size:14px}
+  .aviso{display:inline-block;margin-top:10px;font-size:12px;background:#fff4d6;border:1px solid #f0d58a;padding:4px 10px;border-radius:4px}
+  .grid{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  .col h2{font-size:15px;text-transform:uppercase;letter-spacing:.08em;margin:0 0 10px;display:flex;align-items:center;gap:8px}
+  .tag{font-size:11px;padding:3px 8px;border-radius:3px;font-weight:700;letter-spacing:.04em}
+  .ok .tag{background:var(--ok-bg);color:var(--ok)} .bad .tag{background:var(--bad-bg);color:var(--bad)}
+  .mail{background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+  .bar{background:#eef1f4;padding:8px 12px;display:flex;gap:6px}
+  .bar i{width:10px;height:10px;border-radius:50%;background:#c9cfd6;display:block}
+  .hdr{padding:14px 18px;border-bottom:1px solid var(--line);font-size:13px;line-height:1.7}
+  .hdr b{display:inline-block;width:110px;color:var(--muted);font-weight:500}
+  .subj{font-size:17px;font-weight:700;margin:2px 0 4px}
+  .body{padding:18px;font-size:14px;line-height:1.6;min-height:250px}
+  .btn{display:inline-block;margin:8px 0;padding:9px 16px;border-radius:5px;background:#0b4f8a;color:#fff;font-weight:600;text-decoration:none;font-size:13px}
+  .hover{font-family:"DejaVu Sans Mono",monospace;font-size:11.5px;background:#20262d;color:#e6edf3;padding:6px 9px;border-radius:4px;display:inline-block;margin-top:4px}
+  .foot{padding:10px 18px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+  mark{background:none;color:inherit;position:relative;border-radius:3px;padding:0 2px;margin-right:6px}
+  .bad mark{outline:2px solid var(--bad);outline-offset:1px}
+  .ok mark{outline:2px solid var(--ok);outline-offset:1px}
+  .n{position:absolute;top:-11px;right:-13px;width:20px;height:20px;border-radius:50%;color:#fff;font:700 11px/20px Arial;text-align:center}
+  .bad .n{background:var(--bad)} .ok .n{background:var(--ok)}
+  ol.notes{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px}
+  ol.notes li{display:grid;grid-template-columns:24px 1fr;gap:10px;font-size:13px;line-height:1.45;background:#fff;border:1px solid var(--line);border-radius:6px;padding:9px 12px}
+  ol.notes .n{position:static;display:inline-block}
+  ol.notes strong{display:block}
+  .legend{max-width:1240px;margin:26px auto 0;font-size:12px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <h1>Email legítimo vs. email de phishing — anatomia lado a lado</h1>
+  <p class="sub">Os números assinalam onde estão as diferenças. À direita, cada sinal corresponde a uma regra do detetor (<code>demo/detetor_phishing.py</code>).</p>
+  <span class="aviso">Exemplo didático · "Banco Aurora" é uma entidade fictícia · nenhum destes emails foi enviado</span>
+</header>
+
+<div class="grid">
+  <!-- LEGÍTIMO -->
+  <section class="col ok">
+    <h2><span class="tag">LEGÍTIMO</span> L01 — extrato mensal</h2>
+    <div class="mail">
+      <div class="bar"><i></i><i></i><i></i></div>
+      <div class="hdr">
+        <div class="subj">O seu extrato de novembro está disponível</div>
+        <div><b>De:</b> Banco Aurora &lt;extratos@<mark>bancoaurora.pt<span class="n">1</span></mark>&gt;</div>
+        <div><b>Para:</b> ana.silva@mail.example</div>
+        <div><b>Autenticação:</b> <mark>spf=pass · dkim=pass · dmarc=pass<span class="n">2</span></mark></div>
+      </div>
+      <div class="body">
+        <p><mark>Olá Ana Silva,<span class="n">3</span></mark></p>
+        <p>O extrato da conta terminada em 4821 já está disponível na sua área de cliente.</p>
+        <p><mark>Por segurança, não incluímos links neste email<span class="n">4</span></mark>: aceda a <b>bancoaurora.pt</b> escrevendo o endereço no navegador.</p>
+        <p>Banco Aurora</p>
+      </div>
+      <div class="foot">Resultado do detetor: <b style="color:var(--ok)">BAIXO · 0/100</b></div>
+    </div>
+    <ol class="notes">
+      <li><span class="n">1</span><span><strong>Domínio oficial</strong>O endereço termina exatamente no domínio do banco.</span></li>
+      <li><span class="n">2</span><span><strong>Remetente autenticado</strong>SPF, DKIM e DMARC confirmam que o servidor está autorizado pelo domínio.</span></li>
+      <li><span class="n">3</span><span><strong>Tratamento pessoal</strong>Usa o nome do cliente e dados parciais (4821) que só o banco conhece.</span></li>
+      <li><span class="n">4</span><span><strong>Sem pedido de ação</strong>Não há link, prazo nem pedido de dados — remete para o canal oficial.</span></li>
+    </ol>
+  </section>
+
+  <!-- PHISHING -->
+  <section class="col bad">
+    <h2><span class="tag">PHISHING</span> P01 — "conta bloqueada"</h2>
+    <div class="mail">
+      <div class="bar"><i></i><i></i><i></i></div>
+      <div class="hdr">
+        <div class="subj">A sua conta será <mark>bloqueada em 24 horas<span class="n">4</span></mark></div>
+        <div><b>De:</b> <mark>Banco Aurora<span class="n">1</span></mark> &lt;seguranca@<mark>bancoaurora-alertas.xyz<span class="n">2</span></mark>&gt;</div>
+        <div><b>Para:</b> ana.silva@mail.example</div>
+        <div><b>Autenticação:</b> <mark>spf=fail · dkim=none · dmarc=fail<span class="n">3</span></mark></div>
+      </div>
+      <div class="body">
+        <p><mark>Caro cliente,<span class="n">5</span></mark></p>
+        <p>Detetámos atividade suspeita na sua conta. Para evitar o bloqueio, <mark>confirme os seus dados<span class="n">6</span></mark> nas próximas 24 horas:</p>
+        <a class="btn">https://www.bancoaurora.pt/login</a><br>
+        <span class="hover"><mark style="outline-color:#ff8a80">destino real ao passar o rato → http://bancoaurora-verificacao.xyz/login<span class="n">7</span></mark></span>
+      </div>
+      <div class="foot">Resultado do detetor: <b style="color:var(--bad)">ALTO · 100/100</b> (9 sinais)</div>
+    </div>
+    <ol class="notes">
+      <li><span class="n">1</span><span><strong>Nome falsificado</strong>O nome apresentado é "Banco Aurora", mas o nome é texto livre — qualquer pessoa o pode escrever. <code>nome_vs_dominio</code></span></li>
+      <li><span class="n">2</span><span><strong>Domínio parecido</strong>Inclui a marca, mas o domínio registável é outro, com TLD <i>.xyz</i>. <code>dominio_semelhante</code></span></li>
+      <li><span class="n">3</span><span><strong>Autenticação falhou</strong>O domínio não autoriza este servidor a enviar em seu nome. <code>autenticacao_falhou</code></span></li>
+      <li><span class="n">4</span><span><strong>Urgência e ameaça</strong>Prazo curto para impedir a vítima de pensar. <code>urgencia</code></span></li>
+      <li><span class="n">5</span><span><strong>Saudação genérica</strong>Envio em massa: o atacante não sabe o nome. <code>saudacao_generica</code></span></li>
+      <li><span class="n">6</span><span><strong>Pedido de dados</strong>Um banco não pede confirmação de credenciais por email. <code>pedido_dados</code></span></li>
+      <li><span class="n">7</span><span><strong>Link enganador</strong>O texto mostra o site oficial; o <i>href</i> leva a um domínio do atacante, sem HTTPS. <code>link_texto_diferente</code> · <code>url_sem_https</code></span></li>
+    </ol>
+  </section>
+</div>
+<p class="legend">Projeto académico — Segurança Informática, IADE – Universidade Europeia, 2025/2026. Amostras completas em <code>demo/amostras/</code>.</p>
+</body>
+</html>
