@@ -1,0 +1,21 @@
+amostra,classe_real,pontuacao,nivel,decisao_limiar_50,sinais
+L01_banco_extrato,legitimo,0,BAIXO,legitimo,
+L02_correios_encomenda,legitimo,0,BAIXO,legitimo,
+L03_nuvem_partilha,legitimo,0,BAIXO,legitimo,
+L04_univ_prazo_urgente,legitimo,25,MÉDIO,legitimo,urgencia; pedido_dados
+L05_loja_promocao,legitimo,20,BAIXO,legitimo,urgencia; url_encurtador
+L06_banco_alerta_real,legitimo,0,BAIXO,legitimo,
+L07_colega_zip,legitimo,25,MÉDIO,legitimo,anexo_perigoso
+L08_correios_newsletter,legitimo,15,BAIXO,legitimo,reply_to_diferente
+L09_univ_reset_pedido,legitimo,15,BAIXO,legitimo,pedido_dados
+L10_amigo_texto,legitimo,0,BAIXO,legitimo,
+P01_banco_conta_bloqueada,phishing,100,ALTO,phishing,autenticacao_falhou; nome_vs_dominio; dominio_semelhante; urgencia; pedido_dados; saudacao_generica; url_tld_suspeito; url_sem_https; link_texto_diferente
+P02_correios_taxa,phishing,95,ALTO,phishing,autenticacao_falhou; nome_vs_dominio; dominio_semelhante; urgencia; saudacao_generica; url_encurtador
+P03_nuvem_ip,phishing,100,ALTO,phishing,autenticacao_falhou; nome_vs_dominio; dominio_semelhante; pedido_dados; url_ip; url_sem_https
+P04_fatura_anexo_html,phishing,100,ALTO,phishing,autenticacao_falhou; nome_vs_dominio; dominio_semelhante; urgencia; saudacao_generica; anexo_perigoso
+P05_banco_homoglifo,phishing,90,ALTO,phishing,autenticacao_falhou; nome_vs_dominio; dominio_semelhante; pedido_dados; saudacao_generica
+P06_nuvem_punycode,phishing,80,ALTO,phishing,autenticacao_falhou; pedido_dados; saudacao_generica; url_punycode; link_texto_diferente
+P07_bec_transferencia,phishing,100,ALTO,phishing,autenticacao_falhou; nome_vs_dominio; dominio_semelhante; reply_to_diferente; urgencia; pedido_dados
+P08_conta_comprometida,phishing,15,BAIXO,legitimo,pedido_dados
+P09_loja_premio,phishing,100,ALTO,phishing,autenticacao_falhou; nome_vs_dominio; dominio_semelhante; urgencia; pedido_dados; saudacao_generica; url_tld_suspeito; url_sem_https
+P10_banco_subdominios,phishing,100,ALTO,phishing,autenticacao_falhou; urgencia; pedido_dados; saudacao_generica; url_tld_suspeito; url_sem_https; url_subdominios; dominio_semelhante; link_texto_diferente

@@ -1,0 +1,15 @@
+url,classe_real,tecnica,pontuacao,nivel,sinais
+https://www.bancoaurora.pt/,legitimo,dominio oficial,0,BAIXO,
+https://app.nuvemdrive.com/f/8sd7f6,legitimo,subdominio do dominio oficial,0,BAIXO,
+https://portal.univ-exemplo.pt/exames,legitimo,subdominio do dominio oficial,0,BAIXO,
+https://www.expressopostal.pt/seguimento?id=EP1,legitimo,dominio oficial com parametros,0,BAIXO,
+https://lojasol.pt/campanhas/natal,legitimo,dominio oficial,0,BAIXO,
+https://bit.ly/lojasol-natal,legitimo,encurtador usado em marketing real,10,BAIXO,url_encurtador
+http://bancoaurora-verificacao.xyz/login,phishing,marca no nome + TLD suspeito,40,MÉDIO,url_tld_suspeito; url_sem_https; dominio_semelhante
+http://185.23.44.10/nuvemdrive/login,phishing,endereco IP,25,MÉDIO,url_ip; url_sem_https
+https://bancoaur0ra.pt/atualizar,phishing,homoglifo (0 em vez de o),25,MÉDIO,dominio_semelhante
+https://xn--nuvemdrve-x2a.com/login,phishing,punycode,15,BAIXO,url_punycode
+http://bancoaurora.pt.seguranca.login.verifica-conta.info/,phishing,marca em subdominio,50,ALTO,url_tld_suspeito; url_sem_https; url_subdominios; dominio_semelhante
+https://www.bancoaurora.pt@185.23.44.10/login,phishing,arroba no URL,35,MÉDIO,url_ip; url_arroba
+https://expresso-postal-entregas.top/pagar,phishing,marca com hifen + TLD suspeito,35,MÉDIO,url_tld_suspeito; dominio_semelhante
+https://docs-partilhados.example.net/enunciado,phishing,alojamento generico sem sinais,0,BAIXO,

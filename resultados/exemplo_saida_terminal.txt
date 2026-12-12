@@ -1,0 +1,30 @@
+
+=== P01_banco_conta_bloqueada.eml ===
+Risco: ALTO  (pontuação 100/100)
+  [+25] Falha na autenticação do remetente (SPF/DKIM/DMARC)
+         ↳ spf=fail, dkim=none, dmarc=fail
+  [+25] Remetente usa 'bancoaurora-alertas.xyz', semelhante a 'bancoaurora.pt'
+         ↳ Banco Aurora <seguranca@bancoaurora-alertas.xyz>
+  [+20] Nome 'Banco Aurora' não corresponde ao domínio 'bancoaurora-alertas.xyz'
+         ↳ Banco Aurora <seguranca@bancoaurora-alertas.xyz>
+  [+20] O texto do link mostra um endereço e o destino é outro
+         ↳ mostra 'www.bancoaurora.pt' → leva a 'bancoaurora-verificacao.xyz'
+  [+15] Pede dados sensíveis ou credenciais
+         ↳ confirme os seus dados
+  [+10] Linguagem de urgência ou ameaça
+         ↳ 24 horas
+  [+10] Domínio de topo pouco usual (.xyz)
+         ↳ bancoaurora-verificacao.xyz
+  [+ 5] Saudação genérica (não usa o nome)
+         ↳ caro cliente
+  [+ 5] Ligação sem HTTPS
+         ↳ http://bancoaurora-verificacao.xyz/login
+
+=== L01_banco_extrato.eml ===
+Risco: BAIXO  (pontuação 0/100)
+  Nenhum sinal de phishing encontrado.
+
+=== P08_conta_comprometida.eml ===
+Risco: BAIXO  (pontuação 15/100)
+  [+15] Pede dados sensíveis ou credenciais
+         ↳ inicie sessão
