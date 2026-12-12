@@ -1,0 +1,29 @@
+From: Banco Aurora <apoio@bancoaur0ra.pt>
+To: ana.silva@mail.example
+Subject: =?utf-8?q?Atualiza=C3=A7=C3=A3o_obrigat=C3=B3ria?= de dados
+Date: Fri, 11 Dec 2026 09:14:00 +0000
+Message-ID: <P05_banco_homoglifo@amostra.local>
+Authentication-Results: mx.univ-exemplo.pt; spf=softfail
+ smtp.mailfrom=bancoaur0ra.pt; dkim=none; dmarc=none
+X-Projeto: Amostra ficticia - Seguranca Informatica IADE
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============4208174298390548048=="
+
+--===============4208174298390548048==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Este email requer um cliente com suporte HTML.
+
+--===============4208174298390548048==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Arial"><p>Estimado cliente,</p><p>Ao abrigo =
+da nova regulamenta=C3=A7=C3=A3o, deve atualizar os seus dados banc=C3=A1rios=
+ e o c=C3=B3digo de seguran=C3=A7a do cart=C3=A3o.</p><p><a href=3D"https://b=
+ancoaur0ra.pt/atualizar">Atualizar dados</a></p></body></html>
+
+--===============4208174298390548048==--

@@ -1,0 +1,28 @@
+From: Lueji =?utf-8?q?Covilh=C3=A3?= <lueji@univ-exemplo.pt>
+To: colega@univ-exemplo.pt
+Subject: =?utf-8?q?C=C3=B3digo?= do trabalho de SI
+Date: Fri, 11 Dec 2026 09:14:00 +0000
+Message-ID: <L07_colega_zip@amostra.local>
+Authentication-Results: mx.univ-exemplo.pt; spf=pass
+ smtp.mailfrom=univ-exemplo.pt; dkim=pass header.d=univ-exemplo.pt; dmarc=pass
+ header.from=univ-exemplo.pt
+X-Projeto: Amostra ficticia - Seguranca Informatica IADE
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============8298256107028625274=="
+
+--===============8298256107028625274==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Olá! Segue em anexo o código do trabalho, comprimido. Diz-me se abre bem.
+Lueji
+
+--===============8298256107028625274==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="trabalho_SI.zip"
+MIME-Version: 1.0
+
+Y29udGV1ZG8tZmljdGljaW8=
+
+--===============8298256107028625274==--

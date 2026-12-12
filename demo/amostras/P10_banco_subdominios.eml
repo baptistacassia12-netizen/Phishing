@@ -1,0 +1,30 @@
+From: Seguranca <aviso@verifica-conta.info>
+To: ana.silva@mail.example
+Subject: =?utf-8?q?=C3=9Altimo?= aviso: verifique a sua conta
+Date: Fri, 11 Dec 2026 09:14:00 +0000
+Message-ID: <P10_banco_subdominios@amostra.local>
+Authentication-Results: mx.univ-exemplo.pt; spf=fail
+ smtp.mailfrom=verifica-conta.info; dkim=none; dmarc=fail
+ header.from=verifica-conta.info
+X-Projeto: Amostra ficticia - Seguranca Informatica IADE
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============5814266519565104412=="
+
+--===============5814266519565104412==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Este email requer um cliente com suporte HTML.
+
+--===============5814266519565104412==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Arial"><p>Exmo. cliente,</p><p>=C3=9Altimo a=
+viso antes da suspens=C3=A3o. Verifique a sua conta:</p><p><a href=3D"http://=
+bancoaurora.pt.seguranca.login.verifica-conta.info/">bancoaurora.pt/seguranca=
+</a></p></body></html>
+
+--===============5814266519565104412==--

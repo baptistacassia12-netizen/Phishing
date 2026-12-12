@@ -1,0 +1,29 @@
+From: Expresso Postal <envios@expresso-postal-entregas.top>
+To: ana.silva@mail.example
+Subject: Encomenda retida - pagamento de taxa pendente
+Date: Fri, 11 Dec 2026 09:14:00 +0000
+Message-ID: <P02_correios_taxa@amostra.local>
+Authentication-Results: mx.univ-exemplo.pt; spf=softfail
+ smtp.mailfrom=expresso-postal-entregas.top; dkim=none; dmarc=none
+X-Projeto: Amostra ficticia - Seguranca Informatica IADE
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============4049609066316863709=="
+
+--===============4049609066316863709==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Este email requer um cliente com suporte HTML.
+
+--===============4049609066316863709==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Arial"><p>Caro cliente,</p><p>A sua encomend=
+a est=C3=A1 retida por falta de pagamento de uma taxa de 1,99 =E2=82=AC. Sem =
+pagamento, ser=C3=A1 devolvida hoje mesmo.</p><p><a href=3D"https://bit.ly/3x=
+Enc0m">Pagar taxa</a></p></body></html>
+
+--===============4049609066316863709==--

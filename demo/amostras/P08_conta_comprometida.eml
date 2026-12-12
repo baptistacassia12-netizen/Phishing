@@ -1,0 +1,31 @@
+From: Prof. Marta Reis <marta.reis@univ-exemplo.pt>
+To: lueji@univ-exemplo.pt
+Subject: Enunciado revisto do trabalho final
+Date: Fri, 11 Dec 2026 09:14:00 +0000
+Message-ID: <P08_conta_comprometida@amostra.local>
+Authentication-Results: mx.univ-exemplo.pt; spf=pass
+ smtp.mailfrom=univ-exemplo.pt; dkim=pass header.d=univ-exemplo.pt; dmarc=pass
+ header.from=univ-exemplo.pt
+X-Projeto: Amostra ficticia - Seguranca Informatica IADE
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============1021221631625725561=="
+
+--===============1021221631625725561==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Este email requer um cliente com suporte HTML.
+
+--===============1021221631625725561==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Arial"><p>Ol=C3=A1 Lueji,</p><p>Coloquei o e=
+nunciado revisto do trabalho final numa pasta partilhada. Inicie sess=C3=A3o =
+com a conta da universidade para aceder.</p><p><a href=3D"https://docs-partil=
+hados.example.net/enunciado">Abrir enunciado</a></p><p>Cumprimentos,<br>Marta=
+ Reis</p></body></html>
+
+--===============1021221631625725561==--

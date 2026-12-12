@@ -1,0 +1,30 @@
+From: NuvemDrive <alertas@nuvemdrive.com>
+To: lueji@univ-exemplo.pt
+Subject: O seu =?utf-8?q?espa=C3=A7o?= de armazenamento expirou
+Date: Fri, 11 Dec 2026 09:14:00 +0000
+Message-ID: <P06_nuvem_punycode@amostra.local>
+Authentication-Results: mx.univ-exemplo.pt; spf=fail
+ smtp.mailfrom=nuvemdrive.com; dkim=none; dmarc=fail
+ header.from=nuvemdrive.com
+X-Projeto: Amostra ficticia - Seguranca Informatica IADE
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============2107086129084577032=="
+
+--===============2107086129084577032==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Este email requer um cliente com suporte HTML.
+
+--===============2107086129084577032==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Arial"><p>Caro utilizador,</p><p>O seu armaz=
+enamento expirou e os ficheiros ser=C3=A3o eliminados. Inicie sess=C3=A3o par=
+a manter os ficheiros:</p><p><a href=3D"https://xn--nuvemdrve-x2a.com/login">=
+nuvemdrive.com/login</a></p></body></html>
+
+--===============2107086129084577032==--

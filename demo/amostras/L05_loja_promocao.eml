@@ -1,0 +1,28 @@
+From: LojaSol <novidades@lojasol.pt>
+To: ana.silva@mail.example
+Subject: =?utf-8?q?S=C3=B3?= hoje: 20% em toda a loja
+Date: Fri, 11 Dec 2026 09:14:00 +0000
+Message-ID: <L05_loja_promocao@amostra.local>
+Authentication-Results: mx.univ-exemplo.pt; spf=pass smtp.mailfrom=lojasol.pt;
+ dkim=pass header.d=lojasol.pt; dmarc=pass header.from=lojasol.pt
+X-Projeto: Amostra ficticia - Seguranca Informatica IADE
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============1465476910710962272=="
+
+--===============1465476910710962272==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Este email requer um cliente com suporte HTML.
+
+--===============1465476910710962272==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Arial"><p>Ol=C3=A1 Ana,</p><p>A campanha de =
+Natal expira hoje =C3=A0 meia-noite. <a href=3D"https://bit.ly/lojasol-natal"=
+>Ver campanha</a></p></body></html>
+
+--===============1465476910710962272==--

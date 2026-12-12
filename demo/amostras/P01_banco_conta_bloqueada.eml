@@ -1,0 +1,30 @@
+From: Banco Aurora <seguranca@bancoaurora-alertas.xyz>
+To: ana.silva@mail.example
+Subject: A sua conta =?utf-8?q?ser=C3=A1?= bloqueada em 24 horas
+Date: Fri, 11 Dec 2026 09:14:00 +0000
+Message-ID: <P01_banco_conta_bloqueada@amostra.local>
+Authentication-Results: mx.univ-exemplo.pt; spf=fail
+ smtp.mailfrom=bancoaurora-alertas.xyz; dkim=none; dmarc=fail
+ header.from=bancoaurora-alertas.xyz
+X-Projeto: Amostra ficticia - Seguranca Informatica IADE
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============5362284776512079498=="
+
+--===============5362284776512079498==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Este email requer um cliente com suporte HTML.
+
+--===============5362284776512079498==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Arial"><p>Caro cliente,</p><p>Detet=C3=A1mos=
+ atividade suspeita na sua conta. Para evitar o bloqueio, confirme os seus da=
+dos nas pr=C3=B3ximas 24 horas:</p><p><a href=3D"http://bancoaurora-verificac=
+ao.xyz/login">https://www.bancoaurora.pt/login</a></p></body></html>
+
+--===============5362284776512079498==--

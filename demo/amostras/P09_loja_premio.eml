@@ -1,0 +1,30 @@
+From: LojaSol =?utf-8?q?Pr=C3=A9mios?= <premios@lojasol-premios.click>
+To: ana.silva@mail.example
+Subject: =?utf-8?q?Parab=C3=A9ns!_Ganhou_um_vale_de_500_=E2=82=AC?=
+Date: Fri, 11 Dec 2026 09:14:00 +0000
+Message-ID: <P09_loja_premio@amostra.local>
+Authentication-Results: mx.univ-exemplo.pt; spf=fail
+ smtp.mailfrom=lojasol-premios.click; dkim=none; dmarc=fail
+ header.from=lojasol-premios.click
+X-Projeto: Amostra ficticia - Seguranca Informatica IADE
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============7592034962327789119=="
+
+--===============7592034962327789119==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Este email requer um cliente com suporte HTML.
+
+--===============7592034962327789119==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Arial"><p>Caro cliente,</p><p>Foi selecionad=
+o para receber um vale de 500 =E2=82=AC. A oferta expira hoje: indique o n=C3=
+=BAmero do cart=C3=A3o para valida=C3=A7=C3=A3o.</p><p><a href=3D"http://loja=
+sol-premios.click/vale">Reclamar pr=C3=A9mio</a></p></body></html>
+
+--===============7592034962327789119==--

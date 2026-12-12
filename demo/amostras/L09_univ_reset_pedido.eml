@@ -1,0 +1,31 @@
+From: =?utf-8?q?Servi=C3=A7os_Inform=C3=A1ticos?= <si@univ-exemplo.pt>
+To: lueji@univ-exemplo.pt
+Subject: Pedido de =?utf-8?q?redefini=C3=A7=C3=A3o?= da palavra-passe
+Date: Fri, 11 Dec 2026 09:14:00 +0000
+Message-ID: <L09_univ_reset_pedido@amostra.local>
+Authentication-Results: mx.univ-exemplo.pt; spf=pass
+ smtp.mailfrom=univ-exemplo.pt; dkim=pass header.d=univ-exemplo.pt; dmarc=pass
+ header.from=univ-exemplo.pt
+X-Projeto: Amostra ficticia - Seguranca Informatica IADE
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============7493893711459466179=="
+
+--===============7493893711459466179==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Este email requer um cliente com suporte HTML.
+
+--===============7493893711459466179==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Arial"><p>Cara Lueji,</p><p>Recebemos o seu =
+pedido de redefini=C3=A7=C3=A3o da palavra-passe. Se foi a Lueji, use este li=
+nk nos pr=C3=B3ximos 30 minutos: <a href=3D"https://id.univ-exemplo.pt/reset?=
+t=3Da81f">id.univ-exemplo.pt/reset</a>. Se n=C3=A3o pediu, ignore este email.=
+</p></body></html>
+
+--===============7493893711459466179==--

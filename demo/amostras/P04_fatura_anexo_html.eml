@@ -1,0 +1,31 @@
+From: LojaSol =?utf-8?q?Fatura=C3=A7=C3=A3o?= <faturas@lojasol-faturacao.com>
+To: ana.silva@mail.example
+Subject: Fatura =?utf-8?q?n=2E=C2=BA?= 2026/8812 - pagamento em atraso
+Date: Fri, 11 Dec 2026 09:14:00 +0000
+Message-ID: <P04_fatura_anexo_html@amostra.local>
+Authentication-Results: mx.univ-exemplo.pt; spf=softfail
+ smtp.mailfrom=lojasol-faturacao.com; dkim=none; dmarc=none
+X-Projeto: Amostra ficticia - Seguranca Informatica IADE
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============1333844204924588488=="
+
+--===============1333844204924588488==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Caro cliente,
+
+Em anexo segue a fatura em atraso. Regularize imediatamente para evitar custo=
+s adicionais.
+
+Departamento Financeiro
+
+--===============1333844204924588488==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Fatura_2026_8812.pdf.html"
+MIME-Version: 1.0
+
+PGh0bWw+Zm9ybXVsYXJpby1maWN0aWNpbzwvaHRtbD4=
+
+--===============1333844204924588488==--

@@ -1,0 +1,31 @@
+From: Banco Aurora <seguranca@bancoaurora.pt>
+To: ana.silva@mail.example
+Subject: Novo =?utf-8?q?in=C3=ADcio_de_sess=C3=A3o?= na sua conta
+Date: Fri, 11 Dec 2026 09:14:00 +0000
+Message-ID: <L06_banco_alerta_real@amostra.local>
+Authentication-Results: mx.univ-exemplo.pt; spf=pass
+ smtp.mailfrom=bancoaurora.pt; dkim=pass header.d=bancoaurora.pt; dmarc=pass
+ header.from=bancoaurora.pt
+X-Projeto: Amostra ficticia - Seguranca Informatica IADE
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============5147330488971158922=="
+
+--===============5147330488971158922==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Este email requer um cliente com suporte HTML.
+
+--===============5147330488971158922==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Arial"><p>Ol=C3=A1 Ana Silva,</p><p>Regist=
+=C3=A1mos um in=C3=ADcio de sess=C3=A3o a 10/12 =C3=A0s 21:03 num novo dispos=
+itivo (Lisboa). Se foi a Ana, ignore esta mensagem. Se n=C3=A3o reconhece, li=
+gue para o n=C3=BAmero que consta no verso do seu cart=C3=A3o. Nunca lhe pedi=
+remos c=C3=B3digos ou palavras-passe por email.</p></body></html>
+
+--===============5147330488971158922==--

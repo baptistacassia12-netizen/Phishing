@@ -1,0 +1,30 @@
+From: Expresso Postal <newsletter@expressopostal.pt>
+To: ana.silva@mail.example
+Subject: Novos =?utf-8?q?hor=C3=A1rios?= das lojas em dezembro
+Date: Fri, 11 Dec 2026 09:14:00 +0000
+Message-ID: <L08_correios_newsletter@amostra.local>
+Reply-To: respostas@envios-marketing.example
+Authentication-Results: mx.univ-exemplo.pt; spf=pass
+ smtp.mailfrom=expressopostal.pt; dkim=pass header.d=expressopostal.pt;
+ dmarc=pass header.from=expressopostal.pt
+X-Projeto: Amostra ficticia - Seguranca Informatica IADE
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============4384329926869465857=="
+
+--===============4384329926869465857==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Este email requer um cliente com suporte HTML.
+
+--===============4384329926869465857==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Arial"><p>Ol=C3=A1 Ana,</p><p>Consulte os ho=
+r=C3=A1rios de dezembro em <a href=3D"https://www.expressopostal.pt/lojas">ex=
+pressopostal.pt/lojas</a>.</p></body></html>
+
+--===============4384329926869465857==--

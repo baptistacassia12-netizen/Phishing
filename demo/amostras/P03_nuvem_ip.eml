@@ -1,0 +1,30 @@
+From: NuvemDrive <no-reply@nuvemdrive-share.info>
+To: lueji@univ-exemplo.pt
+Subject: Documento partilhado consigo: Pauta_Final.pdf
+Date: Fri, 11 Dec 2026 09:14:00 +0000
+Message-ID: <P03_nuvem_ip@amostra.local>
+Authentication-Results: mx.univ-exemplo.pt; spf=fail
+ smtp.mailfrom=nuvemdrive-share.info; dkim=none; dmarc=fail
+ header.from=nuvemdrive-share.info
+X-Projeto: Amostra ficticia - Seguranca Informatica IADE
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============8301961427359001487=="
+
+--===============8301961427359001487==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Este email requer um cliente com suporte HTML.
+
+--===============8301961427359001487==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Arial"><p>Foi partilhado um documento consig=
+o. Inicie sess=C3=A3o com a sua palavra-passe para visualizar.</p><p><a href=
+=3D"http://185.23.44.10/nuvemdrive/login">Abrir documento</a></p></body></htm=
+l>
+
+--===============8301961427359001487==--

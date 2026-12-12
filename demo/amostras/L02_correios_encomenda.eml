@@ -1,0 +1,31 @@
+From: Expresso Postal <naoresponder@expressopostal.pt>
+To: ana.silva@mail.example
+Subject: A sua encomenda EP123456789PT =?utf-8?q?est=C3=A1?= a caminho
+Date: Fri, 11 Dec 2026 09:14:00 +0000
+Message-ID: <L02_correios_encomenda@amostra.local>
+Authentication-Results: mx.univ-exemplo.pt; spf=pass
+ smtp.mailfrom=expressopostal.pt; dkim=pass header.d=expressopostal.pt;
+ dmarc=pass header.from=expressopostal.pt
+X-Projeto: Amostra ficticia - Seguranca Informatica IADE
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============7700985106399127105=="
+
+--===============7700985106399127105==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Este email requer um cliente com suporte HTML.
+
+--===============7700985106399127105==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Arial"><p>Ol=C3=A1 Ana,</p><p>A encomenda EP=
+123456789PT saiu do centro de distribui=C3=A7=C3=A3o e ser=C3=A1 entregue ama=
+nh=C3=A3.</p><p>Pode acompanhar em <a href=3D"https://www.expressopostal.pt/s=
+eguimento?id=3DEP123456789PT">www.expressopostal.pt/seguimento</a>.</p></body=
+></html>
+
+--===============7700985106399127105==--

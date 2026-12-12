@@ -1,0 +1,29 @@
+From: NuvemDrive <partilhas@nuvemdrive.com>
+To: lueji@univ-exemplo.pt
+Subject: Rui Costa partilhou =?utf-8?b?wqtSZWxhdG9yaW9fU0kuZG9jeMK7?= consigo
+Date: Fri, 11 Dec 2026 09:14:00 +0000
+Message-ID: <L03_nuvem_partilha@amostra.local>
+Authentication-Results: mx.univ-exemplo.pt; spf=pass
+ smtp.mailfrom=nuvemdrive.com; dkim=pass header.d=nuvemdrive.com; dmarc=pass
+ header.from=nuvemdrive.com
+X-Projeto: Amostra ficticia - Seguranca Informatica IADE
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============5127526786370089355=="
+
+--===============5127526786370089355==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Este email requer um cliente com suporte HTML.
+
+--===============5127526786370089355==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Arial"><p>Rui Costa (rui.costa@univ-exemplo.=
+pt) partilhou um ficheiro consigo.</p><p><a href=3D"https://app.nuvemdrive.co=
+m/f/8sd7f6">Abrir no NuvemDrive</a></p></body></html>
+
+--===============5127526786370089355==--

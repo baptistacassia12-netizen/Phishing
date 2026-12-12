@@ -1,0 +1,14 @@
+From: Rui Costa <rui.costa@univ-exemplo.pt>
+To: lueji@univ-exemplo.pt
+Subject: Jantar sexta?
+Date: Fri, 11 Dec 2026 09:14:00 +0000
+Message-ID: <L10_amigo_texto@amostra.local>
+Authentication-Results: mx.univ-exemplo.pt; spf=pass
+ smtp.mailfrom=univ-exemplo.pt; dkim=pass header.d=univ-exemplo.pt; dmarc=pass
+ header.from=univ-exemplo.pt
+X-Projeto: Amostra ficticia - Seguranca Informatica IADE
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Olá Lueji, combinamos o jantar de sexta às 20h? Abraço, Rui

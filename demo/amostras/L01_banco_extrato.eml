@@ -1,0 +1,31 @@
+From: Banco Aurora <extratos@bancoaurora.pt>
+To: ana.silva@mail.example
+Subject: O seu extrato de novembro =?utf-8?q?est=C3=A1_dispon=C3=ADvel?=
+Date: Fri, 11 Dec 2026 09:14:00 +0000
+Message-ID: <L01_banco_extrato@amostra.local>
+Authentication-Results: mx.univ-exemplo.pt; spf=pass
+ smtp.mailfrom=bancoaurora.pt; dkim=pass header.d=bancoaurora.pt; dmarc=pass
+ header.from=bancoaurora.pt
+X-Projeto: Amostra ficticia - Seguranca Informatica IADE
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============1365502925515047596=="
+
+--===============1365502925515047596==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Este email requer um cliente com suporte HTML.
+
+--===============1365502925515047596==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Arial"><p>Ol=C3=A1 Ana Silva,</p><p>O extrat=
+o da conta terminada em 4821 j=C3=A1 est=C3=A1 dispon=C3=ADvel na sua =C3=A1r=
+ea de cliente. Por seguran=C3=A7a, n=C3=A3o inclu=C3=ADmos links neste email:=
+ aceda a <b>bancoaurora.pt</b> escrevendo o endere=C3=A7o no navegador.</p><p=
+>Banco Aurora</p></body></html>
+
+--===============1365502925515047596==--

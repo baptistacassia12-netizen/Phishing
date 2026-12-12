@@ -1,0 +1,32 @@
+From: =?utf-8?q?Servi=C3=A7os_Acad=C3=A9micos?= <academicos@univ-exemplo.pt>
+To: lueji@univ-exemplo.pt
+Subject: URGENTE: =?utf-8?q?inscri=C3=A7=C3=A3o?= em exames termina em 48
+ horas
+Date: Fri, 11 Dec 2026 09:14:00 +0000
+Message-ID: <L04_univ_prazo_urgente@amostra.local>
+Authentication-Results: mx.univ-exemplo.pt; spf=pass
+ smtp.mailfrom=univ-exemplo.pt; dkim=pass header.d=univ-exemplo.pt; dmarc=pass
+ header.from=univ-exemplo.pt
+X-Projeto: Amostra ficticia - Seguranca Informatica IADE
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============4004282640145928605=="
+
+--===============4004282640145928605==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Este email requer um cliente com suporte HTML.
+
+--===============4004282640145928605==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Arial"><p>Cara Lueji Covilh=C3=A3,</p><p>O p=
+razo de inscri=C3=A7=C3=A3o na =C3=A9poca de recurso termina em 48 horas. Ini=
+cie sess=C3=A3o no portal acad=C3=A9mico para concluir a inscri=C3=A7=C3=A3o:=
+ <a href=3D"https://portal.univ-exemplo.pt/exames">portal.univ-exemplo.pt</a>=
+.</p></body></html>
+
+--===============4004282640145928605==--
